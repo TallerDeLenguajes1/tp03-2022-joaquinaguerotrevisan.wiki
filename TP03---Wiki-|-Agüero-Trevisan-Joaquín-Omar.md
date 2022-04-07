@@ -8,3 +8,6 @@ Las Wikis en **GitHub** son utilizadas para compartir **contenido de mayor infor
 
 ## 6) _Explique con sus propias palabras cuál es la diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?_
 
+La **memoria estática** solo es realizada **antes** de la ejecución de un programa, las variables utilizadas están colocadas **permanentemente** en la memoria de la computadora hasta que el programa **termine** con su ejecución, o al final de una función llamada, y para manejar la colocación de memoria se utiliza la **Pila**. La memoria utilizada **no puede** cambiar de tamaño ni tampoco podemos reutilizar la misma memoria.
+
+
