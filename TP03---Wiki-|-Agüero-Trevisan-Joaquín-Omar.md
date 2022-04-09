@@ -10,4 +10,6 @@ Las Wikis en **GitHub** son utilizadas para compartir **contenido de mayor infor
 
 La **memoria estática** solo es realizada **antes** de la ejecución de un programa, las variables utilizadas están colocadas **permanentemente** en la memoria de la computadora hasta que el programa **termine** con su ejecución, o al final de una función llamada, y para manejar la colocación de memoria se utiliza la **Pila**. La memoria utilizada **no puede** cambiar de tamaño ni tampoco podemos reutilizar la misma memoria.
 
+La **memoria dinámica** es realizada **durante** la ejecución de un programa, las variables utilizadas son colocadas solo si el programa es activado. Utiliza el **heap** para manejar la memoria dinámica, haciéndola **mas eficiente** que la memoria estática. Además la memoria alocada puede ser **reutilizada** y **liberada** cuando ya no se la necesita, y el tamaño de la memoria puede ser **cambiada** según las especificaciones del programador.
+
 
